@@ -1,0 +1,8 @@
+* {
+ box-sizing: border-box;
+ margin: auto;
+ padding: auto;
+}
+body{
+    background-color: pink;
+}
